@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">Robin Bavarva — AI and data science</title><desc id="desc">Midnight blue banner with a luminous three-dimensional neural cube and animated data signals.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07101e"/><stop offset="1" stop-color="#151129"/></linearGradient>
+ <linearGradient id="top" x2="1" y2="1"><stop stop-color="#48e4ff" stop-opacity=".35"/><stop offset="1" stop-color="#6c53fa" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="left" x2="1" y2="1"><stop stop-color="#218be9" stop-opacity=".24"/><stop offset="1" stop-color="#111834" stop-opacity=".65"/></linearGradient>
+ <linearGradient id="right" x2="1" y2="1"><stop stop-color="#9b65ff" stop-opacity=".37"/><stop offset="1" stop-color="#18132e" stop-opacity=".72"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#65e9ff"/><stop offset="1" stop-color="#a994ff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#624bfa" stop-opacity=".30"/><stop offset="1" stop-color="#624bfa" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#51617c" stroke-opacity=".13"/></pattern>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="998" height="338" rx="25" fill="url(#bg)" stroke="#35415b"/><rect x="2" y="2" width="996" height="336" rx="24" fill="url(#grid)"/>
+<ellipse cx="780" cy="180" rx="230" ry="155" fill="url(#halo)"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace"><circle cx="48" cy="43" r="4" fill="#64eecc"/><text x="62" y="48" fill="#91a8bf" font-size="13" letter-spacing="2">KOBLENZ, DE  /  AI &amp; DATA SCIENCE</text></g>
+<path d="M48 77H555" stroke="#33415e" stroke-width="1"/>
+<g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif"><text x="48" y="141" font-size="48" font-weight="700" fill="#f0f5ff" letter-spacing="-2">Robin Bavarva</text><text x="49" y="187" font-size="25" font-weight="600" fill="url(#accent)">Engineering intelligence.</text><text x="50" y="225" font-size="17" fill="#a5b6d0">Machine learning · Retrieval systems · Applied research</text><text x="50" y="253" font-size="15" fill="#b9c9e0">M.Sc. Web &amp; Data Science  ·  Former ISRO research intern</text></g>
+<g font-family="ui-monospace,monospace" font-size="12" fill="#a9b9d1"><rect x="48" y="278" width="160" height="32" rx="8" fill="#111e35" stroke="#37566c"/><text x="61" y="298">BUILDING SYNAPTIX</text><rect x="219" y="278" width="145" height="32" rx="8" fill="#161b35" stroke="#4b4176"/><text x="232" y="298">IEEE RESEARCH</text></g>
+<g transform="translate(786 170)">
+<ellipse cy="100" rx="140" ry="29" fill="none" stroke="#637bac" stroke-opacity=".35" stroke-dasharray="3 7"/><ellipse cy="100" rx="107" ry="19" fill="none" stroke="#60d9ff" stroke-opacity=".3"/>
+<g stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
+<path d="M0 -120 108 -63 0 -6 -108 -63Z" fill="url(#top)" stroke="#80dcff" stroke-width="1.7"/><path d="M-108 -63 0 -6 0 115 -108 56Z" fill="url(#left)" stroke="#55b6fd" stroke-width="1.5"/><path d="M0 -6 108 -63 108 56 0 115Z" fill="url(#right)" stroke="#b396ff" stroke-width="1.5"/>
+<g fill="none" stroke="#a3c8fd" stroke-opacity=".45"><path d="M-72 -44 0 -82 72 -44M-36 -25 36 -63M-72 -82 36 -25M-36 -101 72 -44M-72 -44V76M-36 -25V95M36 -25V95M72 -44V76M-108 -23 0 35 108 -23M-108 17 0 75 108 17"/></g>
+<g stroke="url(#accent)" stroke-width="2" fill="none" stroke-dasharray="5 7"><path d="M-108 -63 -36 -25 0 -45 72 -6 108 -23"/><path d="M-72 36 0 -6 36 15 72 -4"/><animate attributeName="stroke-dashoffset" from="0" to="-48" dur="4s" repeatCount="indefinite"/></g>
+<g fill="#a9f3ff" filter="url(#glow)"><circle cx="-36" cy="-25" r="3.5"/><circle cx="0" cy="-45" r="3.5"/><circle cx="72" cy="-6" r="3.5"/><circle cx="0" cy="-6" r="4.8"><animate attributeName="opacity" values="1;.45;1" dur="2.5s" repeatCount="indefinite"/></circle><circle cx="-72" cy="36" r="3"/><circle cx="36" cy="15" r="3"/></g>
+<path d="M0 -49 39 -28 0 -7 -39 -28Z M-39 -28 0 -7V36L-39 15Z M0 -7 39 -28V15L0 36Z" fill="none" stroke="#c5eaff" stroke-width="1.5" filter="url(#glow)"/>
+</g></g><path d="M600 55h40l16 16M929 271h-30l-16-16" fill="none" stroke="#7289ac" stroke-opacity=".6"/>
+</svg>
